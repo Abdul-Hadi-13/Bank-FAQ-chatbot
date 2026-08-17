@@ -1,0 +1,386 @@
+[
+  {
+    "question": "What is SmartBank FAQ Chatbot?",
+    "answer": "I am the SmartBank virtual assistant. I can help with accounts, debit/credit cards, transfers, loans, mobile banking, ATM issues, and common banking FAQs.",
+    "category": "General",
+    "aliases": ["who are you", "what can you do", "about this bank bot", "help topics"]
+  },
+  {
+    "question": "What services does SmartBank provide?",
+    "answer": "SmartBank provides savings and current accounts, debit/credit cards, domestic and international transfers, loans, bill payments, mobile banking, and ATM services.",
+    "category": "General",
+    "aliases": ["bank services list", "what products do you offer", "facilities of bank", "banking options"]
+  },
+  {
+    "question": "What are your branch banking hours?",
+    "answer": "Most branches are open Monday to Friday, 9:00 AM to 5:00 PM, and selected branches on Saturday, 9:00 AM to 1:00 PM. Sundays and public holidays are closed.",
+    "category": "General",
+    "aliases": ["bank timing", "when is branch open", "working hours", "saturday branch time"]
+  },
+  {
+    "question": "How can I contact SmartBank customer support?",
+    "answer": "Call our 24/7 helpline at 0800-SMART-BANK, email support@smartbank.demo, or use in-app chat in mobile banking. For card blocking, use the helpline immediately.",
+    "category": "Support",
+    "aliases": ["customer care number", "helpline", "talk to bank agent", "support email", "contact bank"]
+  },
+  {
+    "question": "How do I open a new bank account?",
+    "answer": "Visit your nearest branch with CNIC/passport, proof of address, and passport photo, or start account opening in the SmartBank mobile app and complete biometric verification.",
+    "category": "Accounts",
+    "aliases": ["create account", "new savings account", "open current account", "account opening process"]
+  },
+  {
+    "question": "What documents are required to open an account?",
+    "answer": "Usually you need a valid CNIC or passport, proof of address, a passport-size photo, and in some cases income proof or NTN for current/business accounts.",
+    "category": "Accounts",
+    "aliases": ["account opening documents", "KYC papers", "what papers needed", "requirements for new account"]
+  },
+  {
+    "question": "What is the minimum balance for a savings account?",
+    "answer": "For a basic savings account, the minimum balance is PKR 1,000. If balance falls below minimum, a monthly service fee may apply as per schedule of charges.",
+    "category": "Accounts",
+    "aliases": ["minimum deposit", "lowest balance required", "savings account limit", "maintain balance"]
+  },
+  {
+    "question": "How can I check my account balance?",
+    "answer": "Check balance through the SmartBank mobile app, internet banking, ATM, SMS banking, or by calling the helpline after identity verification.",
+    "category": "Accounts",
+    "aliases": ["view balance", "how much money in account", "balance inquiry", "check remaining amount"]
+  },
+  {
+    "question": "How do I download an account statement?",
+    "answer": "Login to mobile/internet banking → Accounts → Statements → select date range → Download PDF. You can also request a statement from the branch.",
+    "category": "Accounts",
+    "aliases": ["bank statement", "transaction history pdf", "mini statement", "account report"]
+  },
+  {
+    "question": "How can I update my registered mobile number?",
+    "answer": "Update your mobile number from Mobile Banking → Profile → Contact Details, or visit a branch with your CNIC for verification.",
+    "category": "Accounts",
+    "aliases": ["change phone number", "update contact number", "new mobile for sms alerts", "registered number change"]
+  },
+  {
+    "question": "How do I update my address or email?",
+    "answer": "Go to Profile Settings in internet/mobile banking, or submit an account information update form at the branch with valid proof where required.",
+    "category": "Accounts",
+    "aliases": ["change address", "update email id", "edit personal details", "profile update bank"]
+  },
+  {
+    "question": "How can I close my bank account?",
+    "answer": "Clear any dues, withdraw or transfer remaining balance, return debit card/cheque book if required, and submit an account closure request at your branch.",
+    "category": "Accounts",
+    "aliases": ["account closure", "delete bank account", "deactivate account", "close savings account"]
+  },
+  {
+    "question": "Why is my account frozen or blocked?",
+    "answer": "Accounts may be blocked due to incomplete KYC, suspicious activity, court orders, repeated wrong PIN/password attempts, or compliance checks. Contact support or your branch immediately.",
+    "category": "Accounts",
+    "aliases": ["account suspended", "cannot transact", "blocked account reason", "frozen balance"]
+  },
+  {
+    "question": "What is KYC and why is it required?",
+    "answer": "KYC means Know Your Customer. It verifies your identity and address to prevent fraud and meet regulations. Incomplete KYC can restrict banking services.",
+    "category": "Accounts",
+    "aliases": ["know your customer", "kyc verification", "why kyc needed", "identity verification bank"]
+  },
+  {
+    "question": "How do I activate internet banking?",
+    "answer": "Register from the SmartBank website/app using your account number and CNIC, set a password, and complete OTP verification sent to your registered mobile number.",
+    "category": "Digital Banking",
+    "aliases": ["online banking signup", "activate ebanking", "register internet banking", "web banking access"]
+  },
+  {
+    "question": "How do I reset my internet banking password?",
+    "answer": "On the login page click Forgot Password, enter your user ID/CNIC and registered mobile/email, then set a new password using the OTP.",
+    "category": "Digital Banking",
+    "aliases": ["forgot net banking password", "reset online banking login", "cannot login internet banking", "ebanking password recovery"]
+  },
+  {
+    "question": "How do I install and register the mobile banking app?",
+    "answer": "Download SmartBank App from Google Play or App Store, select Register, enter account details and CNIC, verify OTP, and create your MPIN/login password.",
+    "category": "Digital Banking",
+    "aliases": ["mobile app registration", "how to use bank app", "download smartbank app", "register on mobile banking"]
+  },
+  {
+    "question": "I forgot my mobile banking MPIN. What should I do?",
+    "answer": "Open the app → Forgot MPIN → verify with OTP and card/account details → create a new MPIN. Do not share OTP or MPIN with anyone.",
+    "category": "Digital Banking",
+    "aliases": ["reset mpin", "forgot app pin", "change mpin", "mobile pin recovery"]
+  },
+  {
+    "question": "Why am I not receiving OTP?",
+    "answer": "Check network signal, ensure your mobile number is registered with the bank, wait 1–2 minutes, and confirm SMS inbox is not full. If still failing, contact helpline to verify your number.",
+    "category": "Digital Banking",
+    "aliases": ["otp not coming", "no sms code", "did not get one time password", "otp delay"]
+  },
+  {
+    "question": "How do I transfer money to another bank account?",
+    "answer": "In mobile/internet banking go to Transfers → Local Transfer/IBFT, enter recipient IBAN/account, amount, purpose, confirm with OTP/MPIN, and keep the receipt.",
+    "category": "Transfers",
+    "aliases": ["send money", "IBFT transfer", "fund transfer", "how to transfer funds", "transfer to other bank"]
+  },
+  {
+    "question": "What is IBAN and where can I find it?",
+    "answer": "IBAN is your International Bank Account Number used for transfers. Find it on your cheque book, account statement, mobile app account details, or branch.",
+    "category": "Transfers",
+    "aliases": ["my iban number", "where is iban", "account iban", "international account number"]
+  },
+  {
+    "question": "What are the daily transfer limits?",
+    "answer": "Standard app transfer limits are usually up to PKR 250,000 per day for verified accounts. Limits can vary by account type and channel. Check Limits section in the app.",
+    "category": "Transfers",
+    "aliases": ["transfer limit", "maximum send amount", "daily ibft limit", "how much can I transfer"]
+  },
+  {
+    "question": "How long does a bank transfer take?",
+    "answer": "Transfers within SmartBank are usually instant. IBFT to other banks is often instant or within a few minutes. Some transfers may take longer during maintenance or cut-off times.",
+    "category": "Transfers",
+    "aliases": ["transfer pending", "when will money arrive", "ibft delay", "funds not received yet"]
+  },
+  {
+    "question": "My transfer failed but money was deducted. What now?",
+    "answer": "Failed transfers are usually reversed automatically within 24–48 hours. Save the transaction ID and contact support if the amount is not returned.",
+    "category": "Transfers",
+    "aliases": ["amount deducted transfer failed", "money reversed", "failed ibft", "transaction failed balance gone"]
+  },
+  {
+    "question": "How do I add a beneficiary?",
+    "answer": "Go to Transfers → Manage Beneficiaries → Add New, enter account title, IBAN/account number and bank name, then verify with OTP. Some banks may apply a cooling period before first transfer.",
+    "category": "Transfers",
+    "aliases": ["save recipient", "add payee", "new beneficiary account", "register transfer account"]
+  },
+  {
+    "question": "Can I make international wire transfers?",
+    "answer": "Yes. Visit your branch or use internet banking if enabled for remittance. You will need beneficiary name, IBAN/account, SWIFT/BIC, bank address, and purpose of payment.",
+    "category": "Transfers",
+    "aliases": ["swift transfer", "send money abroad", "foreign remittance", "international payment"]
+  },
+  {
+    "question": "How do I pay utility bills?",
+    "answer": "Open Mobile Banking → Bill Payment → select company (electricity, gas, water, internet), enter consumer number, confirm amount, and pay with OTP/MPIN.",
+    "category": "Payments",
+    "aliases": ["electricity bill payment", "gas bill", "pay wifi bill", "utility payment"]
+  },
+  {
+    "question": "How can I recharge mobile credit?",
+    "answer": "In the app go to Payments → Mobile Top-up, choose network, enter mobile number and amount, then confirm payment.",
+    "category": "Payments",
+    "aliases": ["mobile load", "prepaid topup", "phone recharge", "easy load from bank"]
+  },
+  {
+    "question": "How do I apply for a debit card?",
+    "answer": "Request a debit card from mobile banking (Cards → Apply) or your branch. After approval, the card is delivered or available for pickup as per your selection.",
+    "category": "Cards",
+    "aliases": ["get atm card", "issue debit card", "apply for visa debit", "new card request"]
+  },
+  {
+    "question": "How do I activate my debit or credit card?",
+    "answer": "Activate via ATM (first PIN set), mobile app Cards section, or helpline after verification. Do not share OTP or card details with anyone.",
+    "category": "Cards",
+    "aliases": ["card activation", "activate atm card", "new card pin set", "enable credit card"]
+  },
+  {
+    "question": "I forgot my ATM PIN. How can I reset it?",
+    "answer": "Reset PIN from the mobile app under Cards → Reset PIN, or through ATM PIN change option if available, or request PIN reset via helpline/branch verification.",
+    "category": "Cards",
+    "aliases": ["atm pin forgot", "change card pin", "reset debit card pin", "pin regeneration"]
+  },
+  {
+    "question": "My debit card is lost or stolen. What should I do?",
+    "answer": "Block the card immediately from the mobile app or helpline, then request a replacement card. Report unauthorized transactions as soon as possible.",
+    "category": "Cards",
+    "aliases": ["lost card", "stolen atm card", "block card urgently", "card missing"]
+  },
+  {
+    "question": "How do I block my card temporarily?",
+    "answer": "Open Mobile App → Cards → select card → Freeze/Temporary Block. You can unfreeze it later from the same menu after login verification.",
+    "category": "Cards",
+    "aliases": ["freeze card", "temporary card block", "disable card for some time", "lock debit card"]
+  },
+  {
+    "question": "Why was my card declined?",
+    "answer": "Common reasons include insufficient balance, incorrect PIN, expired card, merchant/international restriction, daily limit reached, or temporary fraud block.",
+    "category": "Cards",
+    "aliases": ["payment failed at pos", "card not working", "transaction declined", "atm card rejected"]
+  },
+  {
+    "question": "How do I enable international transactions on my card?",
+    "answer": "Enable international usage from Mobile App → Cards → Controls → International Transactions, or call support and request activation before travel.",
+    "category": "Cards",
+    "aliases": ["use card abroad", "foreign transactions enable", "overseas atm usage", "international payment setting"]
+  },
+  {
+    "question": "What should I do in case of unauthorized card transactions?",
+    "answer": "Block the card immediately, download the disputed transaction list, and file a claim with support within the required time. Keep SMS alerts and receipts as evidence.",
+    "category": "Cards",
+    "aliases": ["fraud transaction", "unknown charge on card", "dispute transaction", "money stolen from card"]
+  },
+  {
+    "question": "How can I apply for a personal loan?",
+    "answer": "Apply via Mobile App → Loans → Personal Loan, or visit a branch. You will need CNIC, income proof, bank statements, and may undergo credit assessment.",
+    "category": "Loans",
+    "aliases": ["get personal loan", "loan application", "apply for financing", "borrow money from bank"]
+  },
+  {
+    "question": "What is the interest rate on personal loans?",
+    "answer": "Personal loan rates depend on your credit profile, income, and tenure. Current indicative rates and charges are listed in the Schedule of Charges and loan offer letter.",
+    "category": "Loans",
+    "aliases": ["loan markup", "personal loan rate", "interest percentage financing", "loan charges"]
+  },
+  {
+    "question": "How can I check my loan outstanding balance?",
+    "answer": "Check in Mobile/Internet Banking under Loans, or request an outstanding balance letter from the branch/helpline after verification.",
+    "category": "Loans",
+    "aliases": ["remaining loan amount", "loan balance inquiry", "how much loan left", "outstanding financing"]
+  },
+  {
+    "question": "How do I pay my loan installment?",
+    "answer": "Installments can be auto-debited from your linked account, or paid manually via app transfer, branch deposit, or designated payment channels before due date.",
+    "category": "Loans",
+    "aliases": ["pay emi", "loan repayment", "monthly installment payment", "clear loan due"]
+  },
+  {
+    "question": "Can I prepay or early settle my loan?",
+    "answer": "Yes, most loans allow early settlement. Partial/full prepayment charges may apply as per your loan agreement. Request a settlement letter from the bank.",
+    "category": "Loans",
+    "aliases": ["early loan closure", "prepayment charges", "settle financing", "close loan early"]
+  },
+  {
+    "question": "Why was my loan application rejected?",
+    "answer": "Common reasons include low credit score, unstable income, incomplete documents, high existing debt, or failed verification. You may reapply after improving eligibility.",
+    "category": "Loans",
+    "aliases": ["loan refused", "financing not approved", "application declined reason", "why loan rejected"]
+  },
+  {
+    "question": "How do I apply for a credit card?",
+    "answer": "Apply through the app or website under Cards → Credit Card Application, or visit a branch. Approval depends on income, credit history, and bank policy.",
+    "category": "Cards",
+    "aliases": ["get credit card", "credit card application", "apply visa credit", "new credit card"]
+  },
+  {
+    "question": "How can I increase my credit card limit?",
+    "answer": "Submit a limit enhancement request in the app or at branch. The bank reviews income, repayment history, and credit score before approval.",
+    "category": "Cards",
+    "aliases": ["credit limit upgrade", "enhance card limit", "raise spending limit", "increase credit line"]
+  },
+  {
+    "question": "When is my credit card bill due?",
+    "answer": "Your statement date and due date are shown on the monthly statement and in the app Cards section. Pay at least the minimum due before the due date to avoid late fees.",
+    "category": "Cards",
+    "aliases": ["credit card payment date", "bill due date", "minimum amount due", "card statement due"]
+  },
+  {
+    "question": "Where can I find nearby ATMs or branches?",
+    "answer": "Use Mobile App → Locate Us for ATM/branch map, or check the SmartBank website branch locator with city filters.",
+    "category": "ATM",
+    "aliases": ["atm near me", "branch locator", "nearest bank location", "find atm"]
+  },
+  {
+    "question": "ATM did not dispense cash but money was deducted. What should I do?",
+    "answer": "Keep the ATM receipt/transaction ID and wait up to 24–48 hours for auto-reversal. If not reversed, raise a dispute from the app or helpline with details of time and ATM location.",
+    "category": "ATM",
+    "aliases": ["atm cash not received", "amount deducted atm failed", "atm dispute", "cash not came out"]
+  },
+  {
+    "question": "What is the daily ATM withdrawal limit?",
+    "answer": "Standard debit card ATM withdrawal limits are typically up to PKR 50,000 per day, depending on card type and account package. Check card controls in the app for your exact limit.",
+    "category": "ATM",
+    "aliases": ["atm limit", "withdraw limit per day", "maximum cash withdrawal", "daily cash limit"]
+  },
+  {
+    "question": "Can I use another bank’s ATM?",
+    "answer": "Yes. You can use partner/other bank ATMs, but extra service charges may apply. Prefer SmartBank ATMs to reduce fees.",
+    "category": "ATM",
+    "aliases": ["other bank atm charges", "use different atm", "off us atm", "atm fee another bank"]
+  },
+  {
+    "question": "How do I enable SMS transaction alerts?",
+    "answer": "SMS alerts are usually auto-enabled on registered mobile numbers. Manage alert preferences in App → Settings → Notifications/SMS Alerts.",
+    "category": "Digital Banking",
+    "aliases": ["sms notifications", "transaction alert messages", "enable sms banking alerts", "debit credit sms"]
+  },
+  {
+    "question": "Is mobile banking safe?",
+    "answer": "Yes, if you protect your MPIN/password, enable app lock/biometrics, never share OTP, avoid public Wi-Fi for transactions, and use official app stores only.",
+    "category": "Security",
+    "aliases": ["app security", "is online banking secure", "safe to use mobile banking", "fraud protection tips"]
+  },
+  {
+    "question": "How can I avoid banking fraud and scams?",
+    "answer": "Never share OTP, password, MPIN, or full card details. Bank staff will not ask for OTP. Avoid unknown links/QR codes and report scam calls immediately.",
+    "category": "Security",
+    "aliases": ["phishing call", "otp scam", "fraud prevention", "fake bank message", "scam alert"]
+  },
+  {
+    "question": "Someone is asking for my OTP. What should I do?",
+    "answer": "Do not share it. End the call/chat and block the sender. If you already shared OTP, block cards/login immediately and call helpline for urgent account protection.",
+    "category": "Security",
+    "aliases": ["otp sharing", "gave otp by mistake", "fraud otp request", "scammer asked code"]
+  },
+  {
+    "question": "How do I change my account currency or open a foreign currency account?",
+    "answer": "Visit the branch to open a USD/EUR/GBP foreign currency account subject to bank policy and documents. Currency conversion rates and charges apply.",
+    "category": "Accounts",
+    "aliases": ["fcy account", "dollar account", "foreign currency account", "usd savings"]
+  },
+  {
+    "question": "How can I order a cheque book?",
+    "answer": "Request from Mobile/Internet Banking → Services → Cheque Book Request, or submit a request slip at your branch. Delivery/pickup time is usually a few working days.",
+    "category": "Accounts",
+    "aliases": ["new cheque book", "issue check book", "chequebook request", "order cheques"]
+  },
+  {
+    "question": "How do I stop payment on a cheque?",
+    "answer": "Use internet banking stop-cheque option if available, or visit branch/helpline immediately with cheque number, amount, and reason. Charges may apply.",
+    "category": "Accounts",
+    "aliases": ["cancel cheque", "stop check payment", "cheque stop request", "block issued cheque"]
+  },
+  {
+    "question": "What charges does the bank apply?",
+    "answer": "Service charges vary by product and are listed in the official Schedule of Charges (SOC), including ATM fees, transfer fees, card fees, and account maintenance charges.",
+    "category": "General",
+    "aliases": ["bank fees", "service charges list", "schedule of charges", "hidden charges"]
+  },
+  {
+    "question": "How do I get a bank account maintenance/balance certificate?",
+    "answer": "Request certificates from Mobile Banking → Services → Certificates, or from your branch. Some certificates may require a fee and processing time.",
+    "category": "Accounts",
+    "aliases": ["account maintenance letter", "balance certificate", "bank certificate request", "account confirmation letter"]
+  },
+  {
+    "question": "Do you offer Islamic banking products?",
+    "answer": "Yes. SmartBank offers selected Islamic banking products such as Islamic savings accounts and Shariah-compliant financing through designated branches.",
+    "category": "General",
+    "aliases": ["islamic account", "shariah compliant financing", "halal banking", "islamic loan"]
+  },
+  {
+    "question": "How do I register a complaint against a service issue?",
+    "answer": "Submit a complaint via App → Help → Complaints, email support@smartbank.demo, or visit the branch. You will receive a complaint ticket number for tracking.",
+    "category": "Support",
+    "aliases": ["file complaint", "service issue report", "complaint number", "escalate bank problem"]
+  },
+  {
+    "question": "What if I am not satisfied with complaint resolution?",
+    "answer": "You can ask for escalation to the bank’s complaint management unit. If still unresolved, you may approach the banking regulator/ombudsman as per local rules.",
+    "category": "Support",
+    "aliases": ["escalate complaint", "unresolved issue", "ombudsman bank", "further appeal support"]
+  },
+  {
+    "question": "Can this chatbot transfer money or block my card directly?",
+    "answer": "No. For security, this FAQ chatbot only provides guidance. To transfer money or block a card, use the official SmartBank app, ATM, or helpline after authentication.",
+    "category": "Security",
+    "aliases": ["do it for me", "block my card here", "transfer from chat", "perform transaction in chatbot"]
+  },
+  {
+    "question": "What questions can this bank chatbot answer?",
+    "answer": "I can help with account opening, balance/statement guidance, transfers, cards, loans, ATM issues, mobile banking, charges, fraud safety, and support contacts.",
+    "category": "General",
+    "aliases": ["what can I ask", "supported bank topics", "help menu", "faq topics bank"]
+  },
+  {
+    "question": "Can you tell me my actual account balance here?",
+    "answer": "No. For privacy and security I cannot access live account data in this FAQ chatbot. Please check the official mobile app, ATM, or internet banking.",
+    "category": "Security",
+    "aliases": ["show my balance now", "check my real balance", "tell my amount", "access my account data"]
+  }
+]
